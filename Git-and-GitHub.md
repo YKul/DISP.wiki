@@ -32,43 +32,50 @@ Use the following instructions to add and edit your first Wiki page
 * [I don't see a Wiki tab](https://github.com/YKul/DISP/wiki/Git-and-GitHub#i-dont-see-a-wiki-tab)
 
 ### Make your first page
-1. In the "Create new page" screen, change the title from "Home" to "Hello World!"
-2. Ensure that Edit mode on your toolbar is set to "Markdown"
-3. Delete the welcome message from the content box and click the "h1" button on the toolbar. This will add a `# ` to your content, indicating a primary header format. Title this header "About Me" by simply typing it after the space (eg. `# About Me`).
-4. Go to the next line in the content box and click "h2" to make a secondary header. Title it "My Interests".
-5. Now use "h3" to make a tertiary header. Title it after one of your interests you want to share.
-6. In the next line, click the "Unordered List" button from the toolbar (Hint: You can hover your cursor over the buttons to get a description).
-7. Similar to how you entered the header content, enter content for your first unordered list point after the `* ` and say something about this interest.
-8. On the next line, simply type `* ` to create another unordered list point and say something else about this interest. Notice that you don't need to actually press the buttons!
-9. Click the "Preview" tab at the top to see how it looks! Then click the "Write" tab to get back to the editor.
-10. Repeat step 4 to create a secondary Header titled "Computer Experience".
-11. In the next line, write a short paragraph of a few sentences describing
+1. Ensure that Edit mode on your toolbar is set to "Markdown"
+1. Delete the welcome message from the content box and click the "h1" button on the toolbar. This will add a `# ` to your content, indicating a primary header format. Title this header "About Me" by simply typing it after the space (eg. `# About Me`).
+1. Go to the next line in the content box and click "h2" to make a secondary header. Title it "My Interests".
+1. Now use "h3" to make a tertiary header. Title it after one of your interests you want to share.
+1. In the next line, click the "Unordered List" button from the toolbar (Hint: You can hover your cursor over the buttons to get a description).
+1. Similar to how you entered the header content, enter content for your first unordered list point after the `* ` and say something about this interest.
+1. On the next line, simply type `* ` to create another unordered list point and say something else about this interest. Notice that you don't need to actually press the buttons!
+1. Click the "Preview" tab at the top to see how it looks! Then click the "Write" tab to get back to the editor.
+1. Repeat step 4 to create a secondary Header titled "Computer Experience".
+1. In the next line, write a short paragraph of a few sentences describing
     * Do computers excite you? Why or why not?
     * Are you comfortable working with computers, or do you find it difficult?
     * Have you ever done any programming?
-12. Now create a primary Header titled "Accomplishments"
-13. Click "Save page" at the bottom right. This will take you to your wiki page. Note the URL for this page, as you will need it later.
+
+1. Create a primary Header titled "Accomplishments"
+1. Click "Save page" at the bottom right. This will take you to your wiki page. Note the URL for this page, as you will need it later.
+
+Example:
+> ![Screenshot from 2024-01-08 18-28-48](https://github.com/YKul/DISP/assets/13456838/c2ab82e9-ad33-4ecc-ba13-ff31360267c1)
 
 ### Now make your second page
 
 1. Right-click the green "New page" button and select "Open link in new tab" (this allows you to work on the new page while keeping the wiki open for your first page, which will come in handy later)
-2. Name the new page "Winter 2024"
-3. Make a primary header titled "Accomplishments"
-4. Use the numbered list button to start listing your accomplishments so far. 
-    * For your first list item, use the Link button on the toolbar to create a link that says "I said Hello" and links to the URL of your first Wiki page from before
-5. Save your page
+1. At the top, name the new page "Winter 2024"
+1. Make a primary header titled "Accomplishments"
+1. Use the numbered list button to start listing your accomplishments so far. 
+    * For your first list item, use the Link button on the toolbar to create a link that says "Created Wiki Homepage" and links to the URL of your first Wiki page from before
+1. Save your page
     
 ### Now link your first page to your second
 
 1. Go back to the editor for your first page
-2. On the line below your "Accomplishments" header create a link that says "Winter 2024" and links to the URL of your second page
-3. Save your page
+1. On the line below your "Accomplishments" header create a link that says "Winter 2024" and links to the URL of your second page
+1. Save your page
 
 ### Admire your work
 
 Explore your wiki a little bit. Notice that your headers and pages are organized in a panel to the right for easy navigation.
 
-If you hover your mouse over a header on your Wiki, you'll notice a Link icon appears. This link adds `#HEADER_NAME` to the end of your URL. This can be used to create links to specific sections of your Wiki for quick reference and ease of navigation. This will be useful if you are ever creating more complicated Wikis as you can link users directly to specific instructions or relevant background information.
+If you hover your mouse over a header on your Wiki, you'll notice a Link icon appears. This link adds `#YOUR_HEADER_NAME` to the end of your Wiki's URL. This can be used to create links to specific sections of your Wiki for quick reference and ease of navigation. This will be useful if you are ever creating more complicated Wikis as you can link users directly to specific instructions or relevant background information.
+
+More information about Markdown syntax and formatting can be found at [https://www.markdownguide.org/](https://www.markdownguide.org/)
+
+***
 
 ### I don't see a Wiki tab
 If you do not see the Wiki tab in your repository, follow [this solution](https://github.com/orgs/community/discussions/52202) to enable Wikis for your repository.
