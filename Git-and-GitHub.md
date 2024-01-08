@@ -14,3 +14,6 @@ As a student, you may find it useful for keeping web-hosted back-ups of your ass
 * Set up your profile 
 * Create your first repository
 * Create a Wiki page introducing yourself
+
+#Tasks
+1. Follow [this tutorial](https://docs.github.com/en/get-started/quickstart/creating-an-account-on-github) to create your GitHub account.
