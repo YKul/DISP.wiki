@@ -12,7 +12,7 @@ As a student, you may find it useful for keeping web-hosted back-ups of your ass
 # Learning Objectives
 * Create a GitHub account
 * Create your first repository
-* Create a Wiki page introducing yourself
+* Create a Wiki page
 
 # Tasks
 ##Create an Account
@@ -31,6 +31,7 @@ Use the following instructions to add and edit your first Wiki page
 * [Editing Wiki Pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages#editing-wiki-pages)
 * [I don't see a Wiki tab](https://github.com/YKul/DISP/wiki/Git-and-GitHub#i-dont-see-a-wiki-tab)
 
+### Make your first page
 1. In the "Create new page" screen, change the title from "Home" to "Hello World!"
 2. Ensure that Edit mode on your toolbar is set to "Markdown"
 3. Delete the welcome message from the content box and click the "h1" button on the toolbar. This will add a `# ` to your content, indicating a primary header format. Title this header "About Me" by simply typing it after the space (eg. `# About Me`).
@@ -46,8 +47,17 @@ Use the following instructions to add and edit your first Wiki page
     * Are you comfortable working with computers, or do you find it difficult?
     * Have you ever done any programming?
 12. Now create a primary Header titled "Academics"
-13. Click "Save page" at the bottom right.
-13. Right-click the green "New page" button and select "Open link in new tab"
+13. Click "Save page" at the bottom right. This will take you to your wiki page. Note the URL for this page, as you will need it later.
+
+### Now make your second page
+
+1. Right-click the green "New page" button and select "Open link in new tab" (this allows you to work on the new page while keeping the wiki open for your first page, which will come in handy later)
+2. Name the new page "Winter 2024"
+3. Make a primary header titled "Accomplishments"
+4. Use the numbered list button to start listing your accomplishments so far. 
+    * For your first list item, use the Link button on the toolbar to create a link that says "I said Hello" and links to the URL of your first Wiki page from before
+5. Save your page
+    
 
 
 
