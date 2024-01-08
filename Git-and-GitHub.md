@@ -29,8 +29,29 @@ Follow [these instructions](https://docs.github.com/en/get-started/quickstart/he
 Use the following instructions to add and edit your first Wiki page
 * [Adding Wiki Pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages#adding-wiki-pages)
 * [Editing Wiki Pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages#editing-wiki-pages)
-* 
-In the "Create new Page Name your first Wiki page "About Me"
+* [I don't see a Wiki tab](https://github.com/YKul/DISP/wiki/Git-and-GitHub#i-dont-see-a-wiki-tab)
+
+1. In the "Create new page" screen, change the title from "Home" to "Hello World!"
+2. Ensure that Edit mode on your toolbar is set to "Markdown"
+3. Delete the welcome message from the content box and click the "h1" button on the toolbar. This will add a `# ` to your content, indicating a primary header format. Title this header "About Me" by simply typing it after the space (eg. `# About Me`).
+4. Go to the next line in the content box and click "h2" to make a secondary header. Title it "My Interests".
+5. Now use "h3" to make a tertiary header. Title it after one of your interests you want to share.
+6. In the next line, click the "Unordered List" button from the toolbar (Hint: You can hover your cursor over the buttons to get a description).
+7. Similar to how you entered the header content, enter content for your first unordered list point after the `* ` and say something about this interest.
+8. On the next line, simply type `* ` to create another unordered list point and say something else about this interest. Notice that you don't need to actually press the buttons!
+9. Click the "Preview" tab at the top to see how it looks! Then click the "Write" tab to get back to the editor.
+10. Repeat step 4 to create a secondary Header titled "Computer Experience".
+11. In the next line, write a short paragraph of a few sentences describing
+    * Do computers excite you? Why or why not?
+    * Are you comfortable working with computers, or do you find it difficult?
+    * Have you ever done any programming?
+12. Now create a primary Header titled "Academics"
+13. Click "Save page" at the bottom right.
+13. Right-click the green "New page" button
+
+
+
+
 
 ### I don't see a Wiki tab
 If you do not see the Wiki tab in your repository, follow [this solution](https://github.com/orgs/community/discussions/52202) to enable Wikis for your repository.
