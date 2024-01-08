@@ -9,5 +9,5 @@ In research, you may want to host a project's data-set with some automation file
 
 As a student, you may find it useful for keeping web-hosted back-ups of your assignment work and class notes. This way you can have copies of your work accessible on any device and synchronized between devices. There may be collaborative opportunities on large course projects, or sharing class notes. Unfortunately, most undergraduates are never introduced to GitHub, so you will need to take the initiative to teach others.
 
-# UNITS
+# Lessons
 1. [Welcome to GitHub](https://github.com/YKul/DISP/wiki/Welcome-to-GitHub)
