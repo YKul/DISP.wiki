@@ -15,7 +15,7 @@ As a student, you may find it useful for keeping web-hosted back-ups of your ass
 * Create a Wiki page
 
 # Tasks
-##Create an Account
+## Create an Account
 Follow [these instructions](https://docs.github.com/en/get-started/quickstart/creating-an-account-on-github) to create your GitHub account. 
 
 This account will be for academic and professional use, so choose an appropriate username. This could be something based on your own name like your first name and last initial. Just remember that this will be visible. Because this will be academic/professional, you may want to register using your @dal.ca e-mail address.
