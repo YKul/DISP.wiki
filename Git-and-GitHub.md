@@ -26,6 +26,8 @@ This account will be for academic and professional use, so choose an appropriate
 Follow [these instructions](https://docs.github.com/en/get-started/quickstart/hello-world#creating-a-repository) to create a **Public** respository named "hello-world" with a ReadMe file.
 
 ## Create a Wiki
+You can use [mine](https://github.com/YKul/hello-world/wiki/) as a reference for what yours should end up looking like. I have included screenshots of the markdown formatting for each page under the appropriate sections to help guide you along the steps.
+
 Use the following instructions to add and edit your first Wiki page
 * [Adding Wiki Pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages#adding-wiki-pages)
 * [Editing Wiki Pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages#editing-wiki-pages)
