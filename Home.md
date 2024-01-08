@@ -80,3 +80,5 @@ Now type `pwd` and press the Enter key. This will return an "absolute path" to y
 The best way to become proficient with this tool is by **using it**. Try using the terminal to create folders for all your classes to help you organize your notes and assignment work. Whenever you need to make or move files, see if you can do it using the command line, instead!
 
 ## GitHub
+
+[test](https://github.com/YKul/DISP/wiki/Git-and-GitHub)
