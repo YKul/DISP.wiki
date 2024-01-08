@@ -46,7 +46,7 @@ Use the following instructions to add and edit your first Wiki page
     * Do computers excite you? Why or why not?
     * Are you comfortable working with computers, or do you find it difficult?
     * Have you ever done any programming?
-12. Now create a primary Header titled "Academics"
+12. Now create a primary Header titled "Accomplishments"
 13. Click "Save page" at the bottom right. This will take you to your wiki page. Note the URL for this page, as you will need it later.
 
 ### Now make your second page
@@ -58,10 +58,17 @@ Use the following instructions to add and edit your first Wiki page
     * For your first list item, use the Link button on the toolbar to create a link that says "I said Hello" and links to the URL of your first Wiki page from before
 5. Save your page
     
+### Now link your first page to your second
 
+1. Go back to the editor for your first page
+2. On the line below your "Accomplishments" header create a link that says "Winter 2024" and links to the URL of your second page
+3. Save your page
 
+### Admire your work
 
+Explore your wiki a little bit. Notice that your headers and pages are organized in a panel to the right for easy navigation.
 
+If you hover your mouse over a header on your Wiki, you'll notice a Link icon appears. This link adds `#HEADER_NAME` to the end of your URL. This can be used to create links to specific sections of your Wiki for quick reference and ease of navigation. This will be useful if you are ever creating more complicated Wikis as you can link users directly to specific instructions or relevant background information.
 
 ### I don't see a Wiki tab
 If you do not see the Wiki tab in your repository, follow [this solution](https://github.com/orgs/community/discussions/52202) to enable Wikis for your repository.
