@@ -7,13 +7,37 @@ Together, these tools allow you to document changes to a project over time, back
 
 In research, you may want to host a project's data-set with some automation files used to configure programs and automate the data analysis. This way you can collaborate with other researchers while ensuring methodological transparency and reproducibility of results.
 
-As a student, you may find it useful for keeping web-hosted back-ups of your assignment work and class notes. This way you can have copies of your work accessible on any device and synchronized between devices. There may be collaborative opportunities, but GitHub is rarely introduced at the undergraduate level, so you will have to take the initiative to teach others.
+As a student, you may find it useful for keeping web-hosted back-ups of your assignment work and class notes. This way you can have copies of your work accessible on any device and synchronized between devices. There may be collaborative opportunities on large course projects, or sharing class notes. Unfortunately, most undergraduates are never introduced to GitHub, but now you can take the initiative to teach others.
 
 # Learning Objectives
 * Create a GitHub account
-* Set up your profile 
 * Create your first repository
 * Create a Wiki page introducing yourself
 
-#Tasks
-1. Follow [this tutorial](https://docs.github.com/en/get-started/quickstart/creating-an-account-on-github) to create your GitHub account.
+# Tasks
+##Create an Account
+Follow [these instructions](https://docs.github.com/en/get-started/quickstart/creating-an-account-on-github) to create your GitHub account. 
+
+This account will be for academic and professional use, so choose an appropriate username. This could be something based on your own name like your first name and last initial. Just remember that this will be visible. Because this will be academic/professional, you may want to register using your @dal.ca e-mail address.
+
+2-Factor Authentication (2FA) is a nice security feature, but if you find the instructions hard to follow, it is not critical for now.
+
+## Create a Repository
+Follow [these instructions](https://docs.github.com/en/get-started/quickstart/hello-world#creating-a-repository) to create a **Public** respository named "hello-world" with a ReadMe file.
+
+## Create a Wiki
+Use the following instructions to add and edit your first Wiki page
+* [Adding Wiki Pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages#adding-wiki-pages)
+* [Editing Wiki Pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages#editing-wiki-pages)
+* 
+In the "Create new Page Name your first Wiki page "About Me"
+
+### I don't see a Wiki tab
+If you do not see the Wiki tab in your repository, follow [this solution](https://github.com/orgs/community/discussions/52202) to enable Wikis for your repository.
+
+If you accidentally made your repository **Private** you will not be able to enable Wikis.
+1. Go into the settings for your repository (as described in the above solution).
+2. Scroll to the "Danger Zone" at the bottom. 
+3. Under "Change repository visibility" click "Change visibility" and set it to **Public**.
+
+In the "Create new Page Name your first Wiki page "About Me"
