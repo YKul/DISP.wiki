@@ -47,7 +47,7 @@ Use the following instructions to add and edit your first Wiki page
     * Have you ever done any programming?
 12. Now create a primary Header titled "Academics"
 13. Click "Save page" at the bottom right.
-13. Right-click the green "New page" button
+13. Right-click the green "New page" button and select "Open link in new tab"
 
 
 
