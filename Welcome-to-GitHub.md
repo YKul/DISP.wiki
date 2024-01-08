@@ -4,17 +4,17 @@
 * Create a Wiki page
 
 # Tasks
-## Create an Account
+## 1. Create an Account
 Follow [these instructions](https://docs.github.com/en/get-started/quickstart/creating-an-account-on-github) to create your GitHub account. 
 
 This account will be for academic and professional use, so choose an appropriate username. This could be something based on your own name like your first name and last initial. Just remember that this will be visible. Because this will be academic/professional, you may want to register using your @dal.ca e-mail address.
 
 2-Factor Authentication (2FA) is a nice security feature, but if you find the instructions hard to follow, it is not critical for now.
 
-## Create a Repository
+## 2. Create a Repository
 Follow [these instructions](https://docs.github.com/en/get-started/quickstart/hello-world#creating-a-repository) to create a **Public** respository named "hello-world" with a ReadMe file.
 
-## Create a Wiki
+## 3. Create a Wiki
 You can use [mine](https://github.com/YKul/hello-world/wiki/) as a reference for what yours should end up looking like. I have included screenshots of the markdown formatting for each page under the appropriate sections to help guide you along the steps.
 
 Use the following instructions to add and edit your first Wiki page
