@@ -21,11 +21,17 @@ In research, you may want to host a project's data-set with some shell-script fi
 
 As a student, you may find it useful for keeping web-hosted back-ups of your assignment work and class notes. This way you can have copies of your work accessible on any device and synchronized between devices. There may be collaborative opportunities, but as with the command-line, these tools are rarely taught at the undergraduate level.
 
-# Tasks
+# Learning Objectives
 ## Command-line with bash shell
-### Learning Objectives
 * Access a terminal on your machine
 * Navigate your file system through the command-line
-* Use the command line to create some folders
+* Use the command line to create some folders and files
+
+## Git and GitHub
+* Create a GitHub account
+* Create your first repository
+* Install Git
+* Commit the folders and files you created from the command-line to your repository
+* Set up a Wiki for your repository to introduce yourself
 
 The best way to become proficient with this tool is by **using it**. Try using the terminal to create folders for all your classes to help you organize your notes and assignment work. Whenever you need to make or move files, see if you can do it using the command line, instead!
