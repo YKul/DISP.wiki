@@ -60,7 +60,10 @@ Example:
 1. Use the numbered list button to start listing your accomplishments so far. 
     * For your first list item, use the Link button on the toolbar to create a link that says "Created Wiki Homepage" and links to the URL of your first Wiki page from before
 1. Save your page
-    
+
+Example:
+> ![Screenshot from 2024-01-08 18-35-30](https://github.com/YKul/DISP/assets/13456838/2a774a80-a3e5-4dc1-a6fd-e954ff0db300)
+
 ### Now link your first page to your second
 
 1. Go back to the editor for your first page
@@ -71,7 +74,9 @@ Example:
 
 Explore your wiki a little bit. Notice that your headers and pages are organized in a panel to the right for easy navigation.
 
-If you hover your mouse over a header on your Wiki, you'll notice a Link icon appears. This link adds `#YOUR_HEADER_NAME` to the end of your Wiki's URL. This can be used to create links to specific sections of your Wiki for quick reference and ease of navigation. This will be useful if you are ever creating more complicated Wikis as you can link users directly to specific instructions or relevant background information.
+Click around and notice you can go between your first page and second page by following the links your created.
+
+If you hover your mouse over a header on a Wiki page, you'll notice a Link icon appears. This link adds `#YOUR_HEADER_NAME` to the end of your Wiki's URL (eg. `https://github.com/YKul/hello-world/wiki#computer-experience`). This can be used to create links to specific sections of your Wiki for quick reference and ease of navigation. This will be useful if you are ever creating more complicated Wikis as you can link users directly to specific instructions or relevant background information.
 
 More information about Markdown syntax and formatting can be found at [https://www.markdownguide.org/](https://www.markdownguide.org/)
 
