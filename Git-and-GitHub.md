@@ -9,7 +9,7 @@
 
 Together, these tools allow you to document changes to a project over time, back-up your work, and allow recovery of previous versions. Their true strength is for collaboration by allowing groups to communicate and share or copy projects, merge contributions from multiple people into the same project, and document changes over time.
 
-While these tools are optimized for software developers the platform is versatile, allowing storage of many types of files.
+While these tools are optimized for software developers, the platform is versatile and allows storage of many types of files.
 
 In research, you may want to host configuration files for programs and automation scripts for data analysis to ensure methodological transparency and reproducibility of results. The project can be branched or cloned so others can build on the existing work by testing alternative methods and configurations, or tailoring it to their own datasets without impacting the original project.
 
