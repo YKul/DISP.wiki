@@ -1,7 +1,7 @@
 # Learning Objectives
 * [Create a GitHub account](https://github.com/YKul/DISP/wiki/Welcome-to-GitHub#1-create-an-account)
 * [Create your first repository](https://github.com/YKul/DISP/wiki/Welcome-to-GitHub#2-create-a-repository)
-* [Create a Wiki page](https://github.com/YKul/DISP/wiki/Welcome-to-GitHub#3-create-a-wiki)
+* [Create a Wiki page](https://github.com/YKul/DISP/wiki/Welcome-to-GitHub#3-create-a-wiki) using [Markdown](https://www.markdownguide.org/)
 
 # Tasks
 ## 1. Create an Account
