@@ -18,4 +18,4 @@ As a student, you may find it useful for keeping web-hosted back-ups of your ass
 As with most computational tools, they will become second-nature with practice. By starting early, you are getting a head-start with a skill that nearly every company will recognize and most people eventually need to learn, but few curricula actually teach.
 
 # Lessons
-1. [Welcome to GitHub](https://github.com/YKul/DISP/wiki/Welcome-to-GitHub)
+1. [Getting started with GitHub](https://github.com/YKul/DISP/wiki/Getting-started-with-GitHub)
