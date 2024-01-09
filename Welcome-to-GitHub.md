@@ -59,6 +59,7 @@ Example:
 
 1. Go back to the editor for your first page
 1. On the line below your "Accomplishments" header create a link that says "Winter 2024" and links to the URL of your second page
+1. Continue to explore! Add your own personal touch, see if you can figure out how to add images, emojis, tables, or other information you would like to share. (Hint: Use [https://www.markdownguide.org/](https://www.markdownguide.org/) as a reference for what Markdown language can do!)
 1. Save your page
 
 ### Admire your work
