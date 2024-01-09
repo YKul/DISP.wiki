@@ -1,8 +1,10 @@
 # Motivation
 **Git** is a "version control system", which is a tool for tracking and managing changes to files in a project.
+
 [[Video] How Git Works: Explained in 4 Minutes](https://www.youtube.com/watch?v=e9lnsKot_SQ)
 
 **GitHub** is a web-based service which offers hosting for storing and sharing **Git** projects.
+
 [[Video] What is GitHub](https://www.youtube.com/watch?v=4lkrx2U9f6I)
 
 Together, these tools allow you to document changes to a project over time, back-up your work, and allow recovery of previous versions. Their true strength is for collaboration by allowing groups to communicate and share or copy projects, merge contributions from multiple people into the same project, and document changes over time.
