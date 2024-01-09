@@ -1,3 +1,6 @@
+#https://www.youtube.com/watch?v=id3DGvljhT4 Skip to 8:25
+
+
 # INTRODUCTION
 Welcome to the Wiki page for your introduction to the command-line with bash shell, and version control using Git and GitHub!
 The goal of this introduction is to set up tools that will be used during your program, and to begin familiarizing yourself with some fundamental skills.
@@ -56,12 +59,7 @@ The filepath before the `$` is your "Working Directory". As the name suggests, t
 1. `pwd` Print Working Directory - Prints the current working directory
 2. `cd` Change Directory - Changes the working directory
 3. `ls` List - List the directory contents 
-4. `clr` Clear - Clears the terminal screen
-
-**Terminology**
-* _Filesystem_ - Everything on your computer is either a file containing information, or a folder containing files and/or other folders. The organization of these folders within folder and files within folders makes up a system which we call the "filesystem"
-* _Directory_ - A directory is a location (a folder) within the filesystem.
-* _Filepath_ - A filepath tells us which folders within folders we need to look in to reach a location/directory in the filesystem. 
+4. `clear` Clear - Clears the terminal screen 
 
 It might help to open your computer's file navigator to your user directory so you can follow what we're doing in a way that is more familiar to you. If you are unsure how to do this, please Google "How to open user directory on mac" or "How to open user directory on Windows".
 
