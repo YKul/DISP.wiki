@@ -22,7 +22,9 @@ In the above example, the `~` is a special file path symbol which represents you
 
 Also note that Windows file paths use the backslash '\' whereas Mac and Linux use the forward slash '/').  The `$` is a "prompt symbol", indicating that the terminal is waiting for a command.
 
-#### Practice
+If you are not comfortable with filepaths, you may find it difficult to follow what the next steps are really doing, so I have provided an opportunity to practice.
+
+#### Practice (optional)
 Consider the following example of a MacOS filesystem: 
 
 ![](https://www.oreilly.com/api/v2/epubs/9781449328962/files/httpatomoreillycomsourceoreillyimages1448104.png)
@@ -32,4 +34,80 @@ Consider the following example of a MacOS filesystem:
    /Users/smith/Desktop/manual.pdf`
 </details>
 
-https://www.youtube.com/watch?v=id3DGvljhT4
+### 3. Navigating your filesystem
+While it is not required, [here](https://www.youtube.com/watch?v=id3DGvljhT4) is a fairly short video that goes over everything in this section, as well as reviewing the previous section. I have chosen this video because it is relatively short (11:46), and all the actions are mirrored for you to see in a more conventional graphical file navigator.
+
+**Commands used:**
+1. `pwd` Print Working Directory - Prints the current working directory
+1. `cd` Change Directory - Changes the working directory
+1. `ls` List - List the directory contents 
+1. `clear` Clear - Clears the terminal screen
+
+**Path symbols used:**
+1. `.` Symbolizes the current working directory in a path, or a hidden file in the beginning of a filename (`.Trash`) 
+1. `..` Symbolizes the directory one step before the current working directory
+1. `~` Symbolizes our HOME directory
+
+**Useful Tips**
+Getting used to these will help you get faster with the command line.
+1. Your terminal remembers a history of your commands which you can cycle through with the up and down arrow keys on your keyboard
+1. Usually located above the arrow keys, your Home and End keys move your caret to the beginning or end of a line
+1. Next to Home and End, the delete key deletes the character before the caret, while the insert key toggles your caret mode between insert and replacement modes (replacement replaces text before it as you type, insert inserts it). 
+1. The `man` command followed by another command will bring up the user manual for that command. Example: `man ls`
+
+You may find it helpful to open your file navigator/manager (Explorer, Finder, etc) to follow along visually. 
+
+1. Enter the command `pwd` to determine your current working directory
+1. If you are not in your HOME directory, or unsure if this is your HOME directory, enter the Change Directory command `cd`, followed by a space, and then the symbol for our HOME directory path `~`. Press enter to submit the command. Example: `cd ~`
+1. Use the List command `ls` to view the contents of the working directory. Type `ls` into the command and press enter. You may notice files and folders are shown in different colours.
+1. You should see a list of files and folders that are in this directory. Remembering that directories are case-sensitive, use `cd` to change the Working Directory to your Desktop folder. Note that you can use tab to autocomplete based on the directory's file/folder names. Example: `De+tab` to autocomplete `Desktop`
+1. Now that your are working in your Desktop folder, enter the appropriate command to view the contents.
+1. The `.` and `..` can be used in a filepath to mean the current working directory (`.`) and the folder above the current working directory (`..`). View the contents one folder above your Desktop `ls ..` (Remember, is your HOME directory)
+1. Try to combine it all:
+<details> 
+  <summary>(Click to show answer) Without navigating away from the Desktop, list the contents of some other folder in your HOME directory using 1 command. </summary>
+    ls ~/Documents<br>ls ../Documents<br>ls /home/yourusername/Documents (or Windows equivalent)
+</details>
+1. Use the up arrow-key to bring up your previous `ls` command. Use the Home key to move your caret to the beginning of the line, and your right arrow-key to add a space and `-a` after `ls` (Example: `ls -a ~/Documents`). The -a is called a "flag" or "option". It tells the `ls` command to list ALL of them contents. When using this flag you may notice some files beginning with `.` (Exameple: `.Trash`). These are "hidden" files. Normally these files are hidden from the user for a good reason, but it's nice to know that hidden files exist.
+
+### 3. Create and delete directories
+**Commands used:**
+1. `mkdir` Make Directory - Creates a directory in the working directory with a given name. Also takes `SOME/FILE/PATH/new_dir_name`
+1. `rm` Remove - Removes files and/or folders permanently, **without a prompt or verification**. **You can not recover deleted objects once you use this. There is no trash bin to recover from.**
+
+**Foreword on the rm command**
+This command is an example of how command line doesn't hold your hand and assumes you know what you're doing. Anything you delete with this command is gone. It will not ask "Are you sure?". It will not even give output to tell you what it did. It will just remove things quietly and permanently. To make things more complicated, there are special symbols called "wildcards". For example `*` in a command can be used to represent **any number** of **any character** in **any combination** (In other words... The name of every file and folder in a directory). Just be careful of what you are typing.
+
+The `-i` flag will add a prompt for everything rm is removing, but you need to add it every time (which we will do for now). Note that this flag is case-sensitive and `-I` may have different behaviour on your system.
+
+**Foreword on names**
+It is best practice to avoid using spaces, mathematical symbols (+-/ etc), or special characters (~,. etc) in file and folder names. The space is used to separate command arguments in the terminal, and requires special flags to indicate when it is part of a name. Mathematical operators may have unpredictable results, or may be confused for a directory path. Special operators may have special 'wildcard' meanings, or may tell the system to hide the file, etc.
+
+1. Navigate your working directory to any folder your are comfortable creating folders in (such as your Desktop).
+1. Create a folder called "sandbox" `mkdir sandbox`
+1. Change your working directory to the sandbox folder.
+1. Create a folder with multiple subfolders in the sandbox using the `-p` flag and a filepath of new folders. If you do not include the flag, you will get a "No such file or directory" error. Example: `mkdir -p test1/test2/test3/test4`
+1. Explore these new subdirectories until you are satisfied you understand what the `-p` and filepath in the previous command did.
+1. Navigate your working directory back to the sandbox (if it has changed)
+1. Confirm that you are in the sandbox directory `pwd`
+1. The `rm` command by default only works on files. To delete directories we use the `-r` flag. Enter the command `rm -ri test1` to remove the test1 directory and all its subdirectories. Notice that we can stack the `-r` and `-i` flags into `-ri`, or we can keep them separate (`-r -i`) both will work the same. 
+
+### 3. Making something cool
+We're going to create a complex directory structure that we will use later on. This will demonstrate that single commands can perform complex tasks, and hopefully gives some contextual motivation to explore further on your own.
+
+1. Make sure you are working in your sandbox directory.
+1. Enter the following commands:
+`mkdir -p Winter_2024/{BIOL1000,CHEM1000,ENG1000}/{Notes,Assignments}`<br>
+`mkdir -p Winter_2024/{BIOL1000,CHEM1000,ENG1000}/Notes/$(date +%Y_%m_%d)`<br>
+`mkdir -p Winter_2024/{BIOL1000,CHEM1000}/Assignments/Assignment_{1..4}`
+`mkdir -p Winter_2024/ENG1000/Assignments/Assignment_{1..6}`
+
+Note that the `{TERM1,TERM2}` is called a list, and `1..6` is called a range 
+
+### Optional extra material
+[This discussion](https://askubuntu.com/questions/731721/is-there-a-way-to-create-multiple-directories-at-once-with-mkdir) may help you understand what we did with the commands in section 3 a bit better.
+
+For a more thorough introduction to bash, I recommend the lesson material by [The Carpentries](https://swcarpentry.github.io/shell-novice/). 
+
+The Carpentries is a non-profit organization that hosts workshops to teach computational science skills. Many of them are free, and some of them are online. You can find videos of their workshops through YouTube, including lessons that go a little more in-dept with command line and bash. However, they are usually around 3 hours long and cover more than we needed, so I did not rely on them for this lesson.
+
