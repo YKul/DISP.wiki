@@ -101,6 +101,8 @@ It is best practice to avoid using spaces, mathematical symbols (+-/ etc), or sp
 ### 5. Make something cool
 We're going to create a complex directory structure that we will use later on. This will demonstrate that single commands can perform complex tasks, and hopefully gives some contextual motivation to explore further on your own.
 
+You may want to use copy and paste for this part, but just as drawing teaches you to notice details about visual object, typing commands can teach you to recognize the syntax and structure of each command. In terminal, `ctrl+c` is used to forcefully terminate a running process (useful to know if you ever get hung up in a process). If you want to copy a line from your terminal, you can highlight with your mouse and use `ctrl+shift+c`. Likewise to paste we use `ctrl+shift+v`. This only applies to the terminal window/command line. Your command line might differ, so if this does not work just ask Google for your specific terminal.
+
 1. Make sure you are working in your sandbox directory.
 1. Enter the following commands:<br>
 `mkdir -p Winter_2024/{BIOL1000,CHEM1000,ENG1000}/{Notes,Assignments}`<br>
@@ -108,6 +110,7 @@ We're going to create a complex directory structure that we will use later on. T
 `mkdir -p Winter_2024/{BIOL1000,CHEM1000}/Assignments/Assignment_{1..4}`<br>
 `mkdir -p Winter_2024/ENG1000/Assignments/Assignment_{1..6}`
 1. Explore the directories you have just made either through command line or your file manager (or both!)
+
 Note that the `{TERM1,TERM2}` is called a list, and `1..6` is called a range 
 
 ### Optional extra material
@@ -117,4 +120,4 @@ For a more thorough introduction to bash, I recommend the lesson material by [Th
 
 The Carpentries is a non-profit organization that hosts workshops to teach computational science skills. Many of them are free, and some of them are online. You can find videos of their workshops through YouTube, including lessons that go a little more in-dept with command line and bash. However, they are usually around 3 hours long and cover more than we needed, so I did not rely on them for this lesson.
 
-Otherwise, computational sciences are unique in that there is such a range and quality of free learning material available online, with many communities to answer questions and guide you.
+Otherwise, computational sciences are unique in that there is such a range and quality of free learning material available online, with many communities to answer questions and guide you. Being proficient is not about learning all of the computer languages or memorizing commands, but knowing enough that you can understand what you don't know and where you can look to find the answers.
