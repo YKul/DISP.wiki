@@ -2,7 +2,9 @@
 * [Access a terminal on your machine](https://github.com/YKul/DISP/wiki/Getting-started-with-command-line-and-bash#1-access-a-terminal-and-set-up-bash)
 * [Understand your command prompt and filesystem](https://github.com/YKul/DISP/wiki/Getting-started-with-command-line-and-bash#2-get-to-know-your-terminal)
 * [Navigate your file system through the command-line](https://github.com/YKul/DISP/wiki/Getting-started-with-command-line-and-bash#3-navigating-your-filesystem)
-* Use the command line to create some folders
+* [Use the command line to create and delete some folders](https://github.com/YKul/DISP/wiki/Getting-started-with-command-line-and-bash#4-create-and-delete-directories)
+* [Make something cool](https://github.com/YKul/DISP/wiki/Getting-started-with-command-line-and-bash#5-make-something-cool)
+* [Be inspired](https://github.com/YKul/DISP/wiki/Getting-started-with-command-line-and-bash#optional-extra-material)
 
 # Tasks
 ## 1. Access a terminal and set up bash
@@ -28,7 +30,8 @@ If you are not comfortable with filepaths, you may find it difficult to follow w
 #### Practice (optional)
 Consider the following example of a MacOS filesystem: 
 
-![](https://www.oreilly.com/api/v2/epubs/9781449328962/files/httpatomoreillycomsourceoreillyimages1448104.png)
+![](https://www.oreilly.com/api/v2/epubs/9781449328962/files/httpatomoreillycomsourceoreillyimages1448104.png)<br>
+[https://www.oreilly.com/api/v2/epubs/9781449328962/files/httpatomoreillycomsourceoreillyimages1448104.png](https://www.oreilly.com/api/v2/epubs/9781449328962/files/httpatomoreillycomsourceoreillyimages1448104.png)
 
 <details> 
   <summary>(Click to show answer) Write the full filepath to manual.pdf (filepaths are case-sensitive) </summary>
