@@ -11,11 +11,11 @@ Just a foreword for clarity. When we use the term "locally", we are referring to
 
 For now, you won't need to understand collaborative tools, but watching up to 2:45 of [How Git Works: Explained in 4 Minutes](https://www.youtube.com/watch?v=e9lnsKot_SQ) will introduce enough ideas and terms to get us started. I recommend pausing the video at 2:45 so you can refer back to the diagram with commands to help you understand exactly what we're doing at each step going forward.
 
-## 1. Install git
+## 2. Install git
 
 I will refer you to the [installation instructions by The Carpentries](https://carpentries.github.io/workshop-template/install_instructions/) for your respective systems. Note that Windows users will have already installed git when they set up their bash terminal.
 
-## 1. Configure git
+## 3. Configure git
 
 We will be setting global configurations as opposed to repository-specific configurations. For simplicity, you can use the e-mail address you registered your GitHub account with.
 
@@ -35,7 +35,7 @@ Enter `git config --global init.defaultBranch main` to make sure your default br
 
 If you are ever working with a repository that has a 'master' branch, there is no difference between the 'master' and 'main' branch except the name.
 
-## 1. Create a local repository
+## 4. Create a local repository
 
 1. In your command line terminal, [navigate](https://github.com/YKul/Tutorials/wiki/Getting-started-with-command-line-and-bash#3-navigating-your-filesystem) to your Winter_2024 directory [we made previously](https://github.com/YKul/Tutorials/wiki/Getting-started-with-command-line-and-bash#5-make-something-cool)
 
@@ -45,7 +45,7 @@ If you are ever working with a repository that has a 'master' branch, there is n
 
 1. Enter `git status` to verify that you are on branch 'main'. 
 
-## 1. Add a file to the staging area
+## 5. Add a file to the staging area
 
 1. First let's create an empty file "acquired_skills.txt". We will use the `touch` command, which accesses a filepath to update timestamp data. If the filepath does not exist then an file will be created.
 
@@ -57,7 +57,7 @@ Create the file: `touch acquired_skills.txt`
 1. Use `git add acquired_skill.txt` to add the new file to the staging area, waiting to be committed. Use `git status` and notice the file is now waiting to be committed.
 ![image](https://github.com/YKul/DISP/assets/13456838/32a1080a-1ce0-465a-9739-3045d4678f99)
 
-## 1. Commit the staging area
+## 6. Commit the staging area
 
 Git generally requires you to enter a short message describing your commits. This is good practice for repository management, so make the messages short, clear, and descriptive of what the changes will do. If you need to roll-back a project to a previous version, you'll be thankful for helpful descriptions of each version. Likewise, if you're collaborating with others, commit messages allow you to claim a history of your contributions and communicate to others what has been modified. Lastly, this makes you think more carefully about what you are committing so that the repository history doesn't get needlessly cluttered.
 
@@ -71,7 +71,7 @@ If we use `git status` now, we see there is no longer anything to commit.
 
 A history of commits can be viewed with `git log`
 
-## 1. Make some changes
+## 7. Make some changes
 
 Let's add some text to acquired_skills.txt. To do this we will use the command `echo`, which pushes a message through the output stream. By default, the target for the output stream is our terminal, so whatever we type will be repeated back to us as output.
 
@@ -92,7 +92,7 @@ For example
 
 Finally, add the modified file to the staging area and commit the staging area with a descriptive message as we did previous.
 
-## Push to a remote repository
+## 8. Push to a remote repository
 
 1. First, let's create a new remote repository on GitHub named "SchoolWork", [the same as we did before](https://github.com/YKul/Tutorials/wiki/Getting-started-with-GitHub#2-create-a-repository). However, this project might have sensitive information like assignment work that people might plagiarize, so we might want to select "private", instead of "public".
  
@@ -109,7 +109,7 @@ If you are inclined, there is an official command line tool called [GitHub CLI](
 * You will be asked for your GitHub username and password. Your username is the same as it is on GitHub, and your password is the personal access token you created in the previous step.
 * Reload your repository page in your web browser. You should see your acquired_skills.txt document!
 
-1. Add .gitkeep to push directory structure
+## 9. Add .gitkeep to push directory structure
 
 You've probably noticed that while acquired_skills.txt was transferred to your repository, your empty folders weren't. This is because git only stores files, not empty directories. If you want to transfer a directory structure, we need to put a hidden file in each folder.
 
@@ -132,12 +132,12 @@ I will also provide the explanation of how the answer works separately, so you c
 If that last part doesn't make complete sense... Recall that we shouldn't use spaces or special characters in file names because spaces often separate the different parts of a command, and special characters can have special meanings or mathematical functions. When these symbols must be used, we distinguish them with the backslash, or sometimes by putting them in quotes. This tells the shell to treat them as literal plain-characters.
 </details>
 
-1. Commit and push the changes
+## 10. Commit and push the changes
 
 * You can use `git add .` to add the entire current working directory to the stage, instead of specifying all the folders/files you just changed
 * After you push and reload your repository, you should have folders for all your courses, with all the same Assignments and Notes folders
 
-1. Optional extra material
+## 11. Optional extra material
 
 This all seems pretty useful, but there's a lot of different commands you have to enter to make it work. With bash, you can create custom commands, or you can map long commands to shorter "aliases". Different systems are organized a bit differently, but there's usually a profile or configuration file for bash. By adding a few lines of text you can combine these multi-step processes into a single command, or shorten them so they're easier to remember. For example, `alias newnotes="mkdir -p Winter_2024/{BIOL1000,CHEM1000,ENG1000}/Notes/$(date +%Y_%m_%d)"` will map the long command which creates a date-stamped directory in your notes folders to the much easier to remember command "newnotes". You can try this in your terminal, but unless you add it to your profile or configuration file, it will reset when you close your terminal session. But these are hidden files, and hidden files are usually hidden from the standard user for a reason.
 
