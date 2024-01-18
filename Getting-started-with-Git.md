@@ -98,4 +98,19 @@ Finally, add the modified file to the staging area and commit the staging area w
  
 If you are inclined, there is an official command line tool called [GitHub CLI](https://github.com/cli/cli#installation) that provides integration between GitHub and your terminal.
 
-1. 
+1. [Create a personal access token (classic)](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token-classic). This will be used in place of a password to log you in from the command line, so copy/paste you token to a text document.
+
+1. Add your repository's HTTPS address to origin<br>
+* You can find the HTTPS address of your repository by clicking on the green "<> Code" button. It should look something like `https://github.com/yourusername/yourrepositoryname.git`<br> 
+![image](https://github.com/YKul/DISP/assets/13456838/bff877aa-11f3-4ddd-8f4a-c428e050eef2)
+
+* Enter the command `git remote add origin [YOUR_HTTPS_ADDRESS]`
+* Enter the command `git push -u origin main`
+* Reload your repository page in your web browser. You should see your acquired_skills.txt document!
+
+1. Add .gitkeep to push directory structure
+
+You've probably noticed that while acquired_skills.txt was transferred to your repository, your empty folders weren't. This is because git only stores files, not empty directories. If you want to transfer a directory structure, we need to put a hidden file in each folder.
+
+With Winter_2024 as your working directory, simply type the command `find . -type d -exec touch {}/.gitkeep \;`
+
