@@ -106,11 +106,41 @@ If you are inclined, there is an official command line tool called [GitHub CLI](
 
 * Enter the command `git remote add origin [YOUR_HTTPS_ADDRESS]`
 * Enter the command `git push -u origin main`
+* You will be asked for your GitHub username and password. Your username is the same as it is on GitHub, and your password is the personal access token you created in the previous step.
 * Reload your repository page in your web browser. You should see your acquired_skills.txt document!
 
 1. Add .gitkeep to push directory structure
 
 You've probably noticed that while acquired_skills.txt was transferred to your repository, your empty folders weren't. This is because git only stores files, not empty directories. If you want to transfer a directory structure, we need to put a hidden file in each folder.
 
-With Winter_2024 as your working directory, simply type the command `find . -type d -exec touch {}/.gitkeep \;`
+**OPTIONAL**
+I will provide the answer below, but if you have some time it might be a rewarding exercise to search Google for a single-line command that will put a file in a folder and all its sub-folders. Try using the term "UNIX" to make sure you get command-line specific results. StackExchange or StackOverflow are where you will usually find the most useful answers to such questions. Just be aware that some commands can damage your computer, so don't run anything unless you have an idea of how they work (even if you have to search elsewhere to piece it together). Perhaps navigate to your sandbox to make a test directory you can delete later, or if you need to make a back-up of Winter_2024, navigate to your sandbox directory and enter `cp -R Winter_2024 Winter_2024.backup`. `cp` means "Copy", the `-R` flag means "recursively" (recursively go into each subdirectory and copy), followed by the file you want to copy, and then the name of the new copy.
 
+Searching for answers on Google is a great way of getting exposure to new materials you would have never looked up otherwise. It's also a practical skill that we all rely on. Finding solutions can feel rewarding, and perhaps you will find it challenging but satisfying to solve and understand your first command line automation solution by yourself.
+
+I will also provide the explanation of how the answer works separately, so you can make sure you found the correct answer first, and still try figure out how it works by yourself.
+
+<details> 
+  <summary>(Click to show answer) Write the full filepath to manual.pdf (filepaths are case-sensitive) </summary>
+   With Winter_2024 as your working directory, type the command `find . -type d -exec touch {}/.gitkeep \;`
+</details>
+
+<details> 
+  <summary>(Click to show answer) Explanation</summary>
+   There is a pretty good explanation of the parts of the command [here](https://askubuntu.com/questions/339015/what-does-mean-in-the-find-command).<br> Essentially we are going to `find` in the current directory `.` elements of `-type` directory `d`, and execute `-exec` the command `touch` using the results of `find`, that is the names/paths of all the nested directories, `{}` (remember that we [previously](https://github.com/YKul/DISP/wiki/Getting-started-with-command-line-and-bash#5-make-something-cool) used the curly-brackets to indicate an explicit list of names or number ranges in a directory path. Now it is a list of search results from `find`) and we are going to extend that pathname to include a file within that directory `/.gitkeep`.<br>We end the `-exec` command with a semi-colon, but because the semi-colon may be interpreted as a special character with its own meaning, we use a backslash `\` to indicate that it is part of the command.
+
+If that last part doesn't make complete sense... Recall that we shouldn't use spaces or special characters in file names because spaces often separate the different parts of a command, and special characters can have special meanings or mathematical functions. When these symbols must be used, we distinguish them with the backslash, or sometimes by putting them in quotes. This tells the shell to treat them as literal plain-characters.
+</details>
+
+1. Commit and push the changes
+
+* You can use `git add .` to add the entire current working directory to the stage, instead of specifying all the folders/files you just changed
+* After you push and reload your repository, you should have folders for all your courses, with all the same Assignments and Notes folders
+
+1. Optional extra material
+
+This all seems pretty useful, but there's a lot of different commands you have to enter to make it work. With bash, you can create custom commands, or you can map long commands to shorter "aliases". Different systems are organized a bit differently, but there's usually a profile or configuration file for bash. By adding a few lines of text you can combine these multi-step processes into a single command, or shorten them so they're easier to remember. For example, `alias newnotes="mkdir -p Winter_2024/{BIOL1000,CHEM1000,ENG1000}/Notes/$(date +%Y_%m_%d)"` will map the long command which creates a date-stamped directory in your notes folders to the much easier to remember command "newnotes". You can try this in your terminal, but unless you add it to your profile or configuration file, it will reset when you close your terminal session. But these are hidden files, and hidden files are usually hidden from the standard user for a reason.
+
+If you take the time to learn bash script you can start getting into some real programming. Even though we've covered command-line and git pretty quickly, you have starting foundations for some pretty powerful and versatile stuff.
+
+[The Carpentries](https://swcarpentry.github.io/git-novice/) has a longer tutorial on git that covers a few extra details. You can also find recordings of their workshops for bash, git, and python/R on YouTube (they're usually taught together)
