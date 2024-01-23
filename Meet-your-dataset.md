@@ -13,6 +13,8 @@ By categorically sorting the data points and encoding the observations in a way 
 
 While computers are better at processing numbers than visual data, the organization of data similarly helps them (and their users) parse feature-rich datasets, optimize algorithms, and make interpretations.
 
+In this tutorial we will explore representative example files for this project in order to better understand how the data is organized.
+
 # Learning Objectives
 
 
