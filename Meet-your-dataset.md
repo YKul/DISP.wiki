@@ -16,6 +16,12 @@ While computers are better at processing numbers than visual data, the organizat
 In this tutorial we will explore representative example files for this project in order to better understand how the data is organized.
 
 # Learning Objectives
-
+* Describe the data files
 
 # Tasks
+## 1. Access the data set
+
+Note: The data sets that were sent around by e-mail may have encoding that is incompatible with the NGS shiny platform. If opened for editing, they may become incompatible with the platform.
+1. The data is hosted at `https://github.com/YKul/Tutorials`. Simply click the green `<> Code` button and select "Download ZIP"
+
+
