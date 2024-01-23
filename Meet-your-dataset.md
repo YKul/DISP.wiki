@@ -40,6 +40,23 @@ I have a more stable version of the dataset that was sent to me in a separate e-
 
 1. It's quite easy to see how that file translates into a table. Now here's what `mosom_ex_otu_input.csv` looks like:<br>
 ![Screenshot from 2024-01-22 21-47-46](https://github.com/YKul/DISP/assets/13456838/c23ce791-8821-4e2d-ae0d-5978cc1bc5e5)<br>
-Note that the line count is on the far left. Even though my text editor wraps long lines for readability, they are still considered one continuous line. Remember how the command-line assigns special meanings to certain characters, so we have 
+Note that the line count is on the far left. Even though my text editor wraps long lines for readability, they are still considered one continuous line. This is possible because newlines, tabs, and all other whitespace are actually encoded as special characters in the text line. This is how Excel is able to tell Tab delimiters apart from spaces in text.<br>
+Here's a truncated screenshot of `mosom_ex_otu_input.csv` open as a spreadsheet:<br>
+![image](https://github.com/YKul/DISP/assets/13456838/4e8da831-f258-4f34-a466-179f76a721df)<br>
+Notice that the first row has incrementing numbers. They go up to **1042**. What do you think these represent?
 
+1. Now open `mosom_ex_taxonomy.tsv` any way you want and have a look around.
+
+## 3. Connect some dots
+
+How are these three files organized so the computer can connect the information with the samples?
+Use the three files to answer the following:<br>
+How many OTUs of Family: Rhodocyclaceae Genus: Thauera were in sample_2?
+15
+What temperature is associated with this data? Ammonia (NH3-N)?
+97, 0
+
+## 4. Describe what you have learned about the dataset
+
+1. 
 
