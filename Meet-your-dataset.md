@@ -51,12 +51,17 @@ Notice that the first row has incrementing numbers. They go up to **1042**. What
 
 How are these three files organized so the computer can connect the information with the samples?
 Use the three files to answer the following:<br>
-How many OTUs of Family: Rhodocyclaceae Genus: Thauera were in sample_2?
-15
-What temperature is associated with this data? Ammonia (NH3-N)?
-97, 0
+<details> 
+  <summary>(Click to show answer) How many OTUs of Family: Rhodocyclaceae Genus: Thauera were in sample_2?</summary>
+   15
+</details>
+<details> 
+  <summary>(Click to show answer) What temperature is associated with this data? Ammonia (NH3-N)? </summary>
+   Temperature = 97, NH3-N = 0
+</details>
 
 ## 4. Describe what you have learned about the dataset
 
-1. 
+Now that you have some familiarity with how the NGS input files are organized, write a brief set of instructions on how to format and organize a dataset for input to NGS. This should be intended for someone who, like yourself, has never done this sort of analysis before, and wishes to use the NGS platform to analyze their own data. You may find it helpful to use a spreadsheet to make a generalized version of each file using variables like $SAMPLE_NAME_INT to indicate where labels and headings correspond between the different files. Be sure to explain how columns are separated, and whether fields can contain characters, or numbers only (for our purposes we will assume that fields which only contain numbers in our file must only contain numbers). Also specify if those numbers contain decimals, and how many places.
 
+This will be a starting point for instructions that we will build into a wiki, but for now it is more of an exercise to make encourage engagement with the files, and to understand how they are organized and how the algorithms will navigate them to pull out and match data. You are free to do this independently, or to collaborate.
